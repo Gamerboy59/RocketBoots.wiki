@@ -1,5 +1,3 @@
-### RocketBoots - Permissions
-
 * rocketboots.* - Access to everything
 * rocketboots.boots.* - Can use all Boots
 * rocketboots.boots.gold - Can use gold boots
