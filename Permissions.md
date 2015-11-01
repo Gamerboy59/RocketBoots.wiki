@@ -7,3 +7,4 @@
 * rocketboots.boots.chainmail - Can use chainmail boots
 * rocketboots.launchPlayers - Can launch players when using iron / leather boots (without this, only animals / mobs will be launched)
 * rocketboots.feather - Can use the feather to stop in mid-air while flying
+* rocketboots.bypassFallDamage - Do not receive FallDamage even if globally enabled
